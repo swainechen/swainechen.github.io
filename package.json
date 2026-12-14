@@ -8,7 +8,7 @@
   "devDependencies": {
     "browserslist": ">=4.28.8",
     "color-string": ">=1.5.5",
-    "cssnano": "^7.1.2",
+    "cssnano": "^10.1.1",
     "dot-prop": ">=5.1.1",
     "glob-parent": ">=5.1.2",
     "is-svg": ">=5.0.0",
